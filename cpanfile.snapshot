@@ -1031,10 +1031,10 @@ DISTRIBUTIONS
       Time::Zone 0
       perl 5.006002
       strict 0
-  HTTP-Entity-Parser-0.25
-    pathname: K/KA/KAZEBURO/HTTP-Entity-Parser-0.25.tar.gz
+  HTTP-Entity-Parser-0.26
+    pathname: K/KA/KAZEBURO/HTTP-Entity-Parser-0.26.tar.gz
     provides:
-      HTTP::Entity::Parser 0.25
+      HTTP::Entity::Parser 0.26
       HTTP::Entity::Parser::JSON undef
       HTTP::Entity::Parser::MultiPart undef
       HTTP::Entity::Parser::OctetStream undef
@@ -1495,10 +1495,10 @@ DISTRIBUTIONS
       Moo 2.004000
       Moo::Role 0
       perl 5.008
-  Mozilla-CA-20261105
-    pathname: L/LW/LWP/Mozilla-CA-20261105.tar.gz
+  Mozilla-CA-20261204
+    pathname: L/LW/LWP/Mozilla-CA-20261204.tar.gz
     provides:
-      Mozilla::CA 20261105
+      Mozilla::CA 20261204
     requirements:
       ExtUtils::MakeMaker 0
   Net-SSLeay-1.96
