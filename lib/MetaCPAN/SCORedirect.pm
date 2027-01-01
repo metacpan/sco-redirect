@@ -95,8 +95,11 @@ sub api_call {
         $res = $self->ua->post(
             $self->api_url . $path,
             {
+                headers => {
+                    'Content-Type' => 'application/json',
+                },
                 content => $J->encode($body),
-            }
+            },
         );
     }
     else {
