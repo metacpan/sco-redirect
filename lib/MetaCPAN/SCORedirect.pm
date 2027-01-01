@@ -30,7 +30,7 @@ has ua_options => (
         +{ verify_SSL => 1, };
     }
 );
-has api_url => ( is => 'ro', default => 'https://fastapi.metacpan.org/v1/' );
+has api_url => ( is => 'ro', default => 'https://api.metacpan.org/v1/' );
 has app     => ( is => 'lazy' );
 has raw_source_link => ( is => 'ro', default => 1 );
 has metacpan_url    => ( is => 'ro', default => 'https://metacpan.org/' );
